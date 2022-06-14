@@ -4,7 +4,7 @@ You can use these commands to operate packet-capture tool on different OS.
 ## Windows Commands
 - Start capturing:
 ```cmd
-py main.py rem it will continuously capture until ctrl+c is not pressed.
+py main.py rem it will continuously capture until ctrl+c is pressed.
 ```
 - Filter protocol and capture:
 ```cmd
