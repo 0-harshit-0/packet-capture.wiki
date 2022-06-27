@@ -2,11 +2,27 @@
 You can use these commands to operate packet-capture tool on different OS.
 
 ## Windows Commands
+- Help Message:
+```cmd
+py main.py -h
+```
 - Start capturing:
 ```cmd
-py main.py rem it will continuously capture until ctrl+c is pressed.
+py main.py -n 2 rem by default it will run 9999999999999999999 times.
 ```
 - Filter protocol and capture:
 ```cmd
-py main.py 6 rem protocol number to filter. In this case, it will only return TCP(6).
+py main.py -n 2 -proto 6 rem protocol number to filter. In this case, it will only return TCP(6) and only capture 2 packets.
+```
+- Filter IP(included in destination or source) and capture:
+```cmd
+py main.py -n 2 -ip 10.1.1.4
+```
+- Filter Destination IP(included in destination only) and capture:
+```cmd
+py main.py -n 2 -dip 10.1.1.4
+```
+- Filter Source IP(included in source only) and capture:
+```cmd
+py main.py -n 2 -sip 10.1.1.4
 ```
