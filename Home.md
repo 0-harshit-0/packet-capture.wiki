@@ -27,9 +27,9 @@ py main.py -n 2 -sip 10.1.1.4
 ```
 - Dump the captured packet instead of showing (above filters can also apply here):
 ```cmd
-py main.py -n 2 -d rem the file will be created in same directory as "dump.pcap"
+py main.py -n 2 -d rem the file will be created in same directory as "dump.pcap" by default
 ```
 - Open the dump packet file (above filters can also apply here):
 ```cmd
-py main.py -n 2 -od rem it will only open file named "dump.pcap"
+py main.py -n 2 -od a.pcap rem it will open file named "a.pcap", default is "dump.pcap"
 ```
